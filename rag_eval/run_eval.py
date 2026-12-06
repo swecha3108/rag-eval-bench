@@ -1,22 +1,32 @@
 """Evaluate a retrieval method on SciFact and save the metrics.
-Usage: python -m rag_eval.run_eval --method bm25"""
+Usage: python -m rag_eval.run_eval --method bm25|dense|hybrid"""
 import argparse
 import json
 import sys
 import time
 from pathlib import Path
 
-from rag_eval.data import load_scifact
+from rag_eval.data import DATA_DIR, load_scifact
 from rag_eval.metrics import evaluate, ndcg_at_k
 
 ROOT = Path(__file__).resolve().parents[1]
 RESULTS_DIR = ROOT / "results"
+EMBEDDING_CACHE = DATA_DIR / "embeddings_bge-small-en-v1.5.npy"
 
 
 def build_retriever(method: str, corpus: dict):
     if method == "bm25":
         from rag_eval.bm25 import BM25Retriever
         return BM25Retriever(corpus)
+    if method == "dense":
+        from rag_eval.dense import DenseRetriever
+        return DenseRetriever(corpus, cache_path=EMBEDDING_CACHE)
+    if method == "hybrid":
+        from rag_eval.bm25 import BM25Retriever
+        from rag_eval.dense import DenseRetriever
+        from rag_eval.hybrid import HybridRetriever
+        return HybridRetriever([BM25Retriever(corpus),
+                                DenseRetriever(corpus, cache_path=EMBEDDING_CACHE)])
     raise SystemExit(f"Unknown method: {method}")
 
 
@@ -44,6 +54,8 @@ def main(method: str, top_k: int):
     for name, value in metrics.items():
         print(f"{name:<12}{value:.4f}")
     print(f"\nIndex build: {build_seconds:.1f}s   average query: {avg_ms:.1f} ms")
+    print("(Index build for dense and hybrid is only meaningful on the first run, "
+          "before embeddings are cached.)")
 
     RESULTS_DIR.mkdir(exist_ok=True)
     out_path = RESULTS_DIR / f"{method}.json"
