@@ -1,0 +1,68 @@
+"""Evaluate a retrieval method on SciFact and save the metrics.
+Usage: python -m rag_eval.run_eval --method bm25"""
+import argparse
+import json
+import sys
+import time
+from pathlib import Path
+
+from rag_eval.data import load_scifact
+from rag_eval.metrics import evaluate, ndcg_at_k
+
+ROOT = Path(__file__).resolve().parents[1]
+RESULTS_DIR = ROOT / "results"
+
+
+def build_retriever(method: str, corpus: dict):
+    if method == "bm25":
+        from rag_eval.bm25 import BM25Retriever
+        return BM25Retriever(corpus)
+    raise SystemExit(f"Unknown method: {method}")
+
+
+def main(method: str, top_k: int):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    corpus, queries, qrels = load_scifact("test")
+    print(f"Method: {method}   documents: {len(corpus)}   queries: {len(queries)}")
+
+    start = time.time()
+    retriever = build_retriever(method, corpus)
+    build_seconds = time.time() - start
+
+    results, latencies = {}, []
+    for qid, text in queries.items():
+        started = time.time()
+        hits = retriever.search(text, top_k)
+        latencies.append(time.time() - started)
+        results[qid] = [doc_id for doc_id, _ in hits]
+
+    metrics = evaluate(results, qrels)
+    per_query = {qid: round(ndcg_at_k(results[qid], qrels[qid], 10), 4) for qid in queries}
+    avg_ms = 1000 * sum(latencies) / len(latencies)
+
+    print("\n" + "=" * 40)
+    for name, value in metrics.items():
+        print(f"{name:<12}{value:.4f}")
+    print(f"\nIndex build: {build_seconds:.1f}s   average query: {avg_ms:.1f} ms")
+
+    RESULTS_DIR.mkdir(exist_ok=True)
+    out_path = RESULTS_DIR / f"{method}.json"
+    out_path.write_text(json.dumps({
+        "method": method,
+        "dataset": "BEIR SciFact (test split)",
+        "documents": len(corpus),
+        "queries": len(queries),
+        "metrics": {name: round(value, 4) for name, value in metrics.items()},
+        "index_build_s": round(build_seconds, 2),
+        "avg_query_ms": round(avg_ms, 2),
+        "per_query_ndcg10": per_query,
+    }, indent=2), encoding="utf-8")
+    print(f"\nSaved {out_path.relative_to(ROOT)}")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--method", default="bm25")
+    parser.add_argument("--top-k", type=int, default=100)
+    args = parser.parse_args()
+    main(args.method, args.top_k)
