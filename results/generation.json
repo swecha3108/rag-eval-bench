@@ -1,0 +1,1335 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "retrieval": "dense top-5",
+  "claims": 60,
+  "records": [
+    {
+      "query_id": "549",
+      "gold_in_top5": true,
+      "verdict": "SUPPORTED",
+      "retrieved_ids": [
+        "9433958",
+        "4795303",
+        "2274272",
+        "5137019",
+        "1220287"
+      ],
+      "cited_ids": [
+        "9433958"
+      ],
+      "latency_s": 1.6,
+      "tokens": 1552,
+      "evidence_items": 1,
+      "valid_quotes": 1,
+      "cited_retrieved": 1,
+      "cited_gold": 1,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "623",
+      "gold_in_top5": false,
+      "verdict": "NOT_ENOUGH_INFO",
+      "retrieved_ids": [
+        "22843838",
+        "25599283",
+        "520579",
+        "4462079",
+        "23267371"
+      ],
+      "cited_ids": [],
+      "latency_s": 0.8,
+      "tokens": 1940,
+      "evidence_items": 0,
+      "valid_quotes": 0,
+      "cited_retrieved": 0,
+      "cited_gold": 0,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "1121",
+      "gold_in_top5": true,
+      "verdict": "SUPPORTED",
+      "retrieved_ids": [
+        "10009203",
+        "4456756",
+        "29745822",
+        "16398827",
+        "12932176"
+      ],
+      "cited_ids": [
+        "4456756"
+      ],
+      "latency_s": 0.9,
+      "tokens": 1689,
+      "evidence_items": 1,
+      "valid_quotes": 1,
+      "cited_retrieved": 1,
+      "cited_gold": 1,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "275",
+      "gold_in_top5": true,
+      "verdict": "SUPPORTED",
+      "retrieved_ids": [
+        "4961038",
+        "4920376",
+        "24190159",
+        "28651643",
+        "1285713"
+      ],
+      "cited_ids": [
+        "4961038",
+        "4961038"
+      ],
+      "latency_s": 1.1,
+      "tokens": 1975,
+      "evidence_items": 2,
+      "valid_quotes": 2,
+      "cited_retrieved": 2,
+      "cited_gold": 2,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "820",
+      "gold_in_top5": false,
+      "verdict": "NOT_ENOUGH_INFO",
+      "retrieved_ids": [
+        "18111172",
+        "29828242",
+        "36606083",
+        "20821402",
+        "13384318"
+      ],
+      "cited_ids": [],
+      "latency_s": 0.9,
+      "tokens": 1458,
+      "evidence_items": 0,
+      "valid_quotes": 0,
+      "cited_retrieved": 0,
+      "cited_gold": 0,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "768",
+      "gold_in_top5": false,
+      "verdict": "NOT_ENOUGH_INFO",
+      "retrieved_ids": [
+        "19497526",
+        "1373287",
+        "2890952",
+        "18261004",
+        "12622860"
+      ],
+      "cited_ids": [],
+      "latency_s": 0.8,
+      "tokens": 2375,
+      "evidence_items": 0,
+      "valid_quotes": 0,
+      "cited_retrieved": 0,
+      "cited_gold": 0,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "578",
+      "gold_in_top5": true,
+      "verdict": "CONTRADICTED",
+      "retrieved_ids": [
+        "8764879",
+        "3559136",
+        "15981174",
+        "1617327",
+        "25827024"
+      ],
+      "cited_ids": [
+        "8764879"
+      ],
+      "latency_s": 1.0,
+      "tokens": 1649,
+      "evidence_items": 1,
+      "valid_quotes": 1,
+      "cited_retrieved": 1,
+      "cited_gold": 1,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "399",
+      "gold_in_top5": true,
+      "verdict": "SUPPORTED",
+      "retrieved_ids": [
+        "791050",
+        "471921",
+        "21003930",
+        "42387637",
+        "32357890"
+      ],
+      "cited_ids": [
+        "791050",
+        "791050"
+      ],
+      "latency_s": 1.0,
+      "tokens": 2682,
+      "evidence_items": 2,
+      "valid_quotes": 1,
+      "cited_retrieved": 2,
+      "cited_gold": 2,
+      "all_quotes_valid": false,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "744",
+      "gold_in_top5": true,
+      "verdict": "SUPPORTED",
+      "retrieved_ids": [
+        "4138659",
+        "6454371",
+        "8460275",
+        "16494316",
+        "16319097"
+      ],
+      "cited_ids": [
+        "4138659",
+        "4138659"
+      ],
+      "latency_s": 1.4,
+      "tokens": 1300,
+      "evidence_items": 2,
+      "valid_quotes": 2,
+      "cited_retrieved": 2,
+      "cited_gold": 0,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "517",
+      "gold_in_top5": false,
+      "verdict": "NOT_ENOUGH_INFO",
+      "retrieved_ids": [
+        "6327940",
+        "17656445",
+        "19658917",
+        "31890716",
+        "5687200"
+      ],
+      "cited_ids": [],
+      "latency_s": 1.0,
+      "tokens": 2637,
+      "evidence_items": 0,
+      "valid_quotes": 0,
+      "cited_retrieved": 0,
+      "cited_gold": 0,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "99",
+      "gold_in_top5": true,
+      "verdict": "NOT_ENOUGH_INFO",
+      "retrieved_ids": [
+        "3441524",
+        "18810195",
+        "30208015",
+        "44947611",
+        "22191759"
+      ],
+      "cited_ids": [],
+      "latency_s": 0.8,
+      "tokens": 2001,
+      "evidence_items": 0,
+      "valid_quotes": 0,
+      "cited_retrieved": 0,
+      "cited_gold": 0,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "198",
+      "gold_in_top5": false,
+      "verdict": "NOT_ENOUGH_INFO",
+      "retrieved_ids": [
+        "5132358",
+        "13231899",
+        "17934603",
+        "92308",
+        "29347970"
+      ],
+      "cited_ids": [],
+      "latency_s": 0.7,
+      "tokens": 1712,
+      "evidence_items": 0,
+      "valid_quotes": 0,
+      "cited_retrieved": 0,
+      "cited_gold": 0,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "808",
+      "gold_in_top5": true,
+      "verdict": "CONTRADICTED",
+      "retrieved_ids": [
+        "36606083",
+        "6535392",
+        "18188022",
+        "7260461",
+        "7324039"
+      ],
+      "cited_ids": [
+        "36606083"
+      ],
+      "latency_s": 0.8,
+      "tokens": 1322,
+      "evidence_items": 1,
+      "valid_quotes": 1,
+      "cited_retrieved": 1,
+      "cited_gold": 1,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "1290",
+      "gold_in_top5": true,
+      "verdict": "SUPPORTED",
+      "retrieved_ids": [
+        "4687948",
+        "40156901",
+        "22420524",
+        "5698494",
+        "1711571"
+      ],
+      "cited_ids": [
+        "4687948"
+      ],
+      "latency_s": 1.1,
+      "tokens": 2966,
+      "evidence_items": 1,
+      "valid_quotes": 1,
+      "cited_retrieved": 1,
+      "cited_gold": 1,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "338",
+      "gold_in_top5": true,
+      "verdict": "CONTRADICTED",
+      "retrieved_ids": [
+        "23349986",
+        "24211561",
+        "36288526",
+        "9846940",
+        "2391552"
+      ],
+      "cited_ids": [
+        "23349986"
+      ],
+      "latency_s": 0.9,
+      "tokens": 2827,
+      "evidence_items": 1,
+      "valid_quotes": 1,
+      "cited_retrieved": 1,
+      "cited_gold": 1,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "1221",
+      "gold_in_top5": false,
+      "verdict": "NOT_ENOUGH_INFO",
+      "retrieved_ids": [
+        "9038803",
+        "4325398",
+        "8989616",
+        "8352137",
+        "2402323"
+      ],
+      "cited_ids": [],
+      "latency_s": 1.0,
+      "tokens": 1421,
+      "evidence_items": 0,
+      "valid_quotes": 0,
+      "cited_retrieved": 0,
+      "cited_gold": 0,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "261",
+      "gold_in_top5": false,
+      "verdict": "SUPPORTED",
+      "retrieved_ids": [
+        "32322418",
+        "25822299",
+        "46743299",
+        "35271381",
+        "17097974"
+      ],
+      "cited_ids": [
+        "doc 25822299"
+      ],
+      "latency_s": 1.1,
+      "tokens": 2266,
+      "evidence_items": 1,
+      "valid_quotes": 0,
+      "cited_retrieved": 0,
+      "cited_gold": 0,
+      "all_quotes_valid": false,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "852",
+      "gold_in_top5": true,
+      "verdict": "NOT_ENOUGH_INFO",
+      "retrieved_ids": [
+        "8190282",
+        "13843341",
+        "40867854",
+        "38735355",
+        "474325"
+      ],
+      "cited_ids": [],
+      "latency_s": 0.8,
+      "tokens": 2338,
+      "evidence_items": 0,
+      "valid_quotes": 0,
+      "cited_retrieved": 0,
+      "cited_gold": 0,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "130",
+      "gold_in_top5": true,
+      "verdict": "SUPPORTED",
+      "retrieved_ids": [
+        "27768226",
+        "16979690",
+        "4688277",
+        "25938251",
+        "39652608"
+      ],
+      "cited_ids": [
+        "27768226",
+        "27768226"
+      ],
+      "latency_s": 1.0,
+      "tokens": 2695,
+      "evidence_items": 2,
+      "valid_quotes": 2,
+      "cited_retrieved": 2,
+      "cited_gold": 2,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "415",
+      "gold_in_top5": true,
+      "verdict": "SUPPORTED",
+      "retrieved_ids": [
+        "51386222",
+        "18852643",
+        "20937018",
+        "4505748",
+        "6309659"
+      ],
+      "cited_ids": [
+        "51386222",
+        "6309659"
+      ],
+      "latency_s": 1.2,
+      "tokens": 2729,
+      "evidence_items": 2,
+      "valid_quotes": 1,
+      "cited_retrieved": 2,
+      "cited_gold": 1,
+      "all_quotes_valid": false,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "1226",
+      "gold_in_top5": false,
+      "verdict": "SUPPORTED",
+      "retrieved_ids": [
+        "11951999",
+        "2086909",
+        "24731248",
+        "3863543",
+        "5765455"
+      ],
+      "cited_ids": [
+        "11951999",
+        "11951999"
+      ],
+      "latency_s": 0.9,
+      "tokens": 1794,
+      "evidence_items": 2,
+      "valid_quotes": 2,
+      "cited_retrieved": 2,
+      "cited_gold": 0,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "1191",
+      "gold_in_top5": false,
+      "verdict": "NOT_ENOUGH_INFO",
+      "retrieved_ids": [
+        "10335603",
+        "7211056",
+        "26672703",
+        "13916484",
+        "52850476"
+      ],
+      "cited_ids": [],
+      "latency_s": 0.9,
+      "tokens": 1460,
+      "evidence_items": 0,
+      "valid_quotes": 0,
+      "cited_retrieved": 0,
+      "cited_gold": 0,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "478",
+      "gold_in_top5": true,
+      "verdict": "NOT_ENOUGH_INFO",
+      "retrieved_ids": [
+        "14767844",
+        "1605392",
+        "34854444",
+        "24828165",
+        "13283919"
+      ],
+      "cited_ids": [],
+      "latency_s": 0.6,
+      "tokens": 1369,
+      "evidence_items": 0,
+      "valid_quotes": 0,
+      "cited_retrieved": 0,
+      "cited_gold": 0,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "729",
+      "gold_in_top5": true,
+      "verdict": "CONTRADICTED",
+      "retrieved_ids": [
+        "26851674",
+        "8133180",
+        "18038250",
+        "10279084",
+        "7370282"
+      ],
+      "cited_ids": [
+        "26851674"
+      ],
+      "latency_s": 0.7,
+      "tokens": 1692,
+      "evidence_items": 1,
+      "valid_quotes": 1,
+      "cited_retrieved": 1,
+      "cited_gold": 1,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "921",
+      "gold_in_top5": true,
+      "verdict": "SUPPORTED",
+      "retrieved_ids": [
+        "1642727",
+        "17691617",
+        "12205576",
+        "2424794",
+        "21274919"
+      ],
+      "cited_ids": [
+        "1642727"
+      ],
+      "latency_s": 0.8,
+      "tokens": 2369,
+      "evidence_items": 1,
+      "valid_quotes": 1,
+      "cited_retrieved": 1,
+      "cited_gold": 1,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "1232",
+      "gold_in_top5": true,
+      "verdict": "CONTRADICTED",
+      "retrieved_ids": [
+        "13905670",
+        "4427060",
+        "25571386",
+        "1265945",
+        "24783597"
+      ],
+      "cited_ids": [
+        "13905670"
+      ],
+      "latency_s": 1.0,
+      "tokens": 2122,
+      "evidence_items": 1,
+      "valid_quotes": 1,
+      "cited_retrieved": 1,
+      "cited_gold": 1,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "514",
+      "gold_in_top5": true,
+      "verdict": "NOT_ENOUGH_INFO",
+      "retrieved_ids": [
+        "16256507",
+        "44572913",
+        "3034412",
+        "36960449",
+        "4462079"
+      ],
+      "cited_ids": [],
+      "latency_s": 0.8,
+      "tokens": 2542,
+      "evidence_items": 0,
+      "valid_quotes": 0,
+      "cited_retrieved": 0,
+      "cited_gold": 0,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "659",
+      "gold_in_top5": true,
+      "verdict": "NOT_ENOUGH_INFO",
+      "retrieved_ids": [
+        "34481589",
+        "2522977",
+        "15997009",
+        "1215116",
+        "10526279"
+      ],
+      "cited_ids": [],
+      "latency_s": 1.1,
+      "tokens": 1576,
+      "evidence_items": 0,
+      "valid_quotes": 0,
+      "cited_retrieved": 0,
+      "cited_gold": 0,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "431",
+      "gold_in_top5": false,
+      "verdict": "NOT_ENOUGH_INFO",
+      "retrieved_ids": [
+        "19922508",
+        "14496749",
+        "29429111",
+        "2543135",
+        "23887844"
+      ],
+      "cited_ids": [],
+      "latency_s": 0.8,
+      "tokens": 1351,
+      "evidence_items": 0,
+      "valid_quotes": 0,
+      "cited_retrieved": 0,
+      "cited_gold": 0,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "148",
+      "gold_in_top5": true,
+      "verdict": "SUPPORTED",
+      "retrieved_ids": [
+        "1084345",
+        "52887689",
+        "6599693",
+        "15728433",
+        "56528795"
+      ],
+      "cited_ids": [
+        "1084345",
+        "56528795"
+      ],
+      "latency_s": 0.9,
+      "tokens": 1807,
+      "evidence_items": 2,
+      "valid_quotes": 1,
+      "cited_retrieved": 2,
+      "cited_gold": 1,
+      "all_quotes_valid": false,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "907",
+      "gold_in_top5": true,
+      "verdict": "SUPPORTED",
+      "retrieved_ids": [
+        "6923961",
+        "21181273",
+        "6945691",
+        "7975937",
+        "12513042"
+      ],
+      "cited_ids": [
+        "6923961"
+      ],
+      "latency_s": 0.8,
+      "tokens": 1678,
+      "evidence_items": 1,
+      "valid_quotes": 1,
+      "cited_retrieved": 1,
+      "cited_gold": 1,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "690",
+      "gold_in_top5": false,
+      "verdict": "NOT_ENOUGH_INFO",
+      "retrieved_ids": [
+        "19487477",
+        "7227763",
+        "21623140",
+        "21472388",
+        "25969485"
+      ],
+      "cited_ids": [],
+      "latency_s": 0.9,
+      "tokens": 2438,
+      "evidence_items": 0,
+      "valid_quotes": 0,
+      "cited_retrieved": 0,
+      "cited_gold": 0,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "832",
+      "gold_in_top5": true,
+      "verdict": "SUPPORTED",
+      "retrieved_ids": [
+        "30303335",
+        "6936141",
+        "10562341",
+        "7116734",
+        "37964706"
+      ],
+      "cited_ids": [
+        "30303335",
+        "30303335"
+      ],
+      "latency_s": 1.3,
+      "tokens": 2143,
+      "evidence_items": 2,
+      "valid_quotes": 2,
+      "cited_retrieved": 2,
+      "cited_gold": 2,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "279",
+      "gold_in_top5": true,
+      "verdict": "SUPPORTED",
+      "retrieved_ids": [
+        "14376683",
+        "37677954",
+        "83667891",
+        "16172576",
+        "34287602"
+      ],
+      "cited_ids": [
+        "14376683"
+      ],
+      "latency_s": 3.9,
+      "tokens": 1953,
+      "evidence_items": 1,
+      "valid_quotes": 1,
+      "cited_retrieved": 1,
+      "cited_gold": 1,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "1175",
+      "gold_in_top5": false,
+      "verdict": "NOT_ENOUGH_INFO",
+      "retrieved_ids": [
+        "16058322",
+        "15319019",
+        "26011884",
+        "15663829",
+        "35684881"
+      ],
+      "cited_ids": [],
+      "latency_s": 0.8,
+      "tokens": 2840,
+      "evidence_items": 0,
+      "valid_quotes": 0,
+      "cited_retrieved": 0,
+      "cited_gold": 0,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "903",
+      "gold_in_top5": true,
+      "verdict": "CONTRADICTED",
+      "retrieved_ids": [
+        "10648422",
+        "9334631",
+        "5372773",
+        "8639034",
+        "854417"
+      ],
+      "cited_ids": [
+        "10648422"
+      ],
+      "latency_s": 0.9,
+      "tokens": 1936,
+      "evidence_items": 1,
+      "valid_quotes": 1,
+      "cited_retrieved": 1,
+      "cited_gold": 1,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "1024",
+      "gold_in_top5": false,
+      "verdict": "NOT_ENOUGH_INFO",
+      "retrieved_ids": [
+        "26672703",
+        "8494570",
+        "36082224",
+        "6078882",
+        "42520882"
+      ],
+      "cited_ids": [],
+      "latency_s": 0.7,
+      "tokens": 1324,
+      "evidence_items": 0,
+      "valid_quotes": 0,
+      "cited_retrieved": 0,
+      "cited_gold": 0,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "1216",
+      "gold_in_top5": true,
+      "verdict": "NOT_ENOUGH_INFO",
+      "retrieved_ids": [
+        "24142891",
+        "19756935",
+        "33390472",
+        "21754541",
+        "2260571"
+      ],
+      "cited_ids": [],
+      "latency_s": 0.8,
+      "tokens": 1864,
+      "evidence_items": 0,
+      "valid_quotes": 0,
+      "cited_retrieved": 0,
+      "cited_gold": 0,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "57",
+      "gold_in_top5": true,
+      "verdict": "CONTRADICTED",
+      "retrieved_ids": [
+        "4709641",
+        "13814480",
+        "35777860",
+        "13293033",
+        "4459491"
+      ],
+      "cited_ids": [
+        "4709641"
+      ],
+      "latency_s": 0.9,
+      "tokens": 1830,
+      "evidence_items": 1,
+      "valid_quotes": 1,
+      "cited_retrieved": 1,
+      "cited_gold": 1,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "1",
+      "gold_in_top5": false,
+      "verdict": "NOT_ENOUGH_INFO",
+      "retrieved_ids": [
+        "4346436",
+        "17388232",
+        "29638116",
+        "7583104",
+        "21456232"
+      ],
+      "cited_ids": [],
+      "latency_s": 0.9,
+      "tokens": 1410,
+      "evidence_items": 0,
+      "valid_quotes": 0,
+      "cited_retrieved": 0,
+      "cited_gold": 0,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "783",
+      "gold_in_top5": false,
+      "verdict": "CONTRADICTED",
+      "retrieved_ids": [
+        "39084565",
+        "24338780",
+        "8246922",
+        "1386103",
+        "21878751"
+      ],
+      "cited_ids": [
+        "39084565",
+        "24338780"
+      ],
+      "latency_s": 1.0,
+      "tokens": 1836,
+      "evidence_items": 2,
+      "valid_quotes": 2,
+      "cited_retrieved": 2,
+      "cited_gold": 0,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "48",
+      "gold_in_top5": true,
+      "verdict": "NOT_ENOUGH_INFO",
+      "retrieved_ids": [
+        "11349166",
+        "29955650",
+        "27063470",
+        "13734012",
+        "5850219"
+      ],
+      "cited_ids": [],
+      "latency_s": 0.8,
+      "tokens": 2862,
+      "evidence_items": 0,
+      "valid_quotes": 0,
+      "cited_retrieved": 0,
+      "cited_gold": 0,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "238",
+      "gold_in_top5": true,
+      "verdict": "NOT_ENOUGH_INFO",
+      "retrieved_ids": [
+        "18421962",
+        "2000038",
+        "2251426",
+        "23727313",
+        "4463811"
+      ],
+      "cited_ids": [],
+      "latency_s": 1.2,
+      "tokens": 1265,
+      "evidence_items": 0,
+      "valid_quotes": 0,
+      "cited_retrieved": 0,
+      "cited_gold": 0,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "443",
+      "gold_in_top5": true,
+      "verdict": "SUPPORTED",
+      "retrieved_ids": [
+        "10165258",
+        "9911547",
+        "5415832",
+        "19583924",
+        "1145473"
+      ],
+      "cited_ids": [
+        "10165258"
+      ],
+      "latency_s": 0.9,
+      "tokens": 1492,
+      "evidence_items": 1,
+      "valid_quotes": 1,
+      "cited_retrieved": 1,
+      "cited_gold": 1,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "1179",
+      "gold_in_top5": false,
+      "verdict": "NOT_ENOUGH_INFO",
+      "retrieved_ids": [
+        "10627801",
+        "3033830",
+        "20725212",
+        "20018321",
+        "15419873"
+      ],
+      "cited_ids": [],
+      "latency_s": 1.5,
+      "tokens": 1583,
+      "evidence_items": 0,
+      "valid_quotes": 0,
+      "cited_retrieved": 0,
+      "cited_gold": 0,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "1385",
+      "gold_in_top5": true,
+      "verdict": "CONTRADICTED",
+      "retrieved_ids": [
+        "306006",
+        "9283422",
+        "33030946",
+        "12956194",
+        "16532419"
+      ],
+      "cited_ids": [
+        "306006"
+      ],
+      "latency_s": 0.9,
+      "tokens": 1749,
+      "evidence_items": 1,
+      "valid_quotes": 1,
+      "cited_retrieved": 1,
+      "cited_gold": 1,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "956",
+      "gold_in_top5": true,
+      "verdict": "NOT_ENOUGH_INFO",
+      "retrieved_ids": [
+        "12956194",
+        "3127341",
+        "21754541",
+        "6061927",
+        "3610282"
+      ],
+      "cited_ids": [],
+      "latency_s": 1.0,
+      "tokens": 1769,
+      "evidence_items": 0,
+      "valid_quotes": 0,
+      "cited_retrieved": 0,
+      "cited_gold": 0,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "212",
+      "gold_in_top5": false,
+      "verdict": "NOT_ENOUGH_INFO",
+      "retrieved_ids": [
+        "9291668",
+        "11935250",
+        "4679264",
+        "7808055",
+        "23665162"
+      ],
+      "cited_ids": [],
+      "latency_s": 0.8,
+      "tokens": 1997,
+      "evidence_items": 0,
+      "valid_quotes": 0,
+      "cited_retrieved": 0,
+      "cited_gold": 0,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "236",
+      "gold_in_top5": true,
+      "verdict": "NOT_ENOUGH_INFO",
+      "retrieved_ids": [
+        "4388470",
+        "23581096",
+        "29641682",
+        "5002665",
+        "41380943"
+      ],
+      "cited_ids": [],
+      "latency_s": 1.0,
+      "tokens": 1565,
+      "evidence_items": 0,
+      "valid_quotes": 0,
+      "cited_retrieved": 0,
+      "cited_gold": 0,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "1292",
+      "gold_in_top5": true,
+      "verdict": "CONTRADICTED",
+      "retrieved_ids": [
+        "56893404",
+        "23389795",
+        "9196472",
+        "17324544",
+        "15663829"
+      ],
+      "cited_ids": [
+        "56893404"
+      ],
+      "latency_s": 1.1,
+      "tokens": 2159,
+      "evidence_items": 1,
+      "valid_quotes": 1,
+      "cited_retrieved": 1,
+      "cited_gold": 1,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "882",
+      "gold_in_top5": true,
+      "verdict": "CONTRADICTED",
+      "retrieved_ids": [
+        "14803797",
+        "5687200",
+        "44624045",
+        "71341302",
+        "12709184"
+      ],
+      "cited_ids": [
+        "14803797"
+      ],
+      "latency_s": 0.9,
+      "tokens": 2545,
+      "evidence_items": 1,
+      "valid_quotes": 1,
+      "cited_retrieved": 1,
+      "cited_gold": 1,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "693",
+      "gold_in_top5": true,
+      "verdict": "CONTRADICTED",
+      "retrieved_ids": [
+        "24088502",
+        "42373943",
+        "80522346",
+        "25420421",
+        "18174210"
+      ],
+      "cited_ids": [
+        "24088502"
+      ],
+      "latency_s": 7.6,
+      "tokens": 2678,
+      "evidence_items": 1,
+      "valid_quotes": 1,
+      "cited_retrieved": 1,
+      "cited_gold": 1,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "1213",
+      "gold_in_top5": false,
+      "verdict": "NOT_ENOUGH_INFO",
+      "retrieved_ids": [
+        "21498497",
+        "17934603",
+        "8317408",
+        "7489663",
+        "22621251"
+      ],
+      "cited_ids": [],
+      "latency_s": 0.7,
+      "tokens": 1779,
+      "evidence_items": 0,
+      "valid_quotes": 0,
+      "cited_retrieved": 0,
+      "cited_gold": 0,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "1199",
+      "gold_in_top5": false,
+      "verdict": "NOT_ENOUGH_INFO",
+      "retrieved_ids": [
+        "7454794",
+        "21557614",
+        "30981192",
+        "4687948",
+        "2522977"
+      ],
+      "cited_ids": [],
+      "latency_s": 1.1,
+      "tokens": 1902,
+      "evidence_items": 0,
+      "valid_quotes": 0,
+      "cited_retrieved": 0,
+      "cited_gold": 0,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "437",
+      "gold_in_top5": false,
+      "verdict": "NOT_ENOUGH_INFO",
+      "retrieved_ids": [
+        "2359152",
+        "5836",
+        "39851630",
+        "3391547",
+        "5765455"
+      ],
+      "cited_ids": [],
+      "latency_s": 0.7,
+      "tokens": 1731,
+      "evidence_items": 0,
+      "valid_quotes": 0,
+      "cited_retrieved": 0,
+      "cited_gold": 0,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "814",
+      "gold_in_top5": true,
+      "verdict": "NOT_ENOUGH_INFO",
+      "retrieved_ids": [
+        "33387953",
+        "6363093",
+        "21164071",
+        "22036571",
+        "10326242"
+      ],
+      "cited_ids": [],
+      "latency_s": 0.8,
+      "tokens": 1925,
+      "evidence_items": 0,
+      "valid_quotes": 0,
+      "cited_retrieved": 0,
+      "cited_gold": 0,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "775",
+      "gold_in_top5": true,
+      "verdict": "NOT_ENOUGH_INFO",
+      "retrieved_ids": [
+        "43014661",
+        "11569583",
+        "31293581",
+        "27635177",
+        "32275758"
+      ],
+      "cited_ids": [],
+      "latency_s": 5.1,
+      "tokens": 1519,
+      "evidence_items": 0,
+      "valid_quotes": 0,
+      "cited_retrieved": 0,
+      "cited_gold": 0,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "1259",
+      "gold_in_top5": true,
+      "verdict": "SUPPORTED",
+      "retrieved_ids": [
+        "24341590",
+        "13069283",
+        "12438901",
+        "25973484",
+        "20454006"
+      ],
+      "cited_ids": [
+        "24341590",
+        "13069283"
+      ],
+      "latency_s": 1.4,
+      "tokens": 3190,
+      "evidence_items": 2,
+      "valid_quotes": 2,
+      "cited_retrieved": 2,
+      "cited_gold": 1,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "388",
+      "gold_in_top5": true,
+      "verdict": "NOT_ENOUGH_INFO",
+      "retrieved_ids": [
+        "1148122",
+        "21602220",
+        "12881593",
+        "471735",
+        "1554348"
+      ],
+      "cited_ids": [],
+      "latency_s": 0.8,
+      "tokens": 1774,
+      "evidence_items": 0,
+      "valid_quotes": 0,
+      "cited_retrieved": 0,
+      "cited_gold": 0,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    },
+    {
+      "query_id": "362",
+      "gold_in_top5": true,
+      "verdict": "NOT_ENOUGH_INFO",
+      "retrieved_ids": [
+        "38587347",
+        "9705208",
+        "10354110",
+        "5003144",
+        "8629328"
+      ],
+      "cited_ids": [],
+      "latency_s": 0.9,
+      "tokens": 1193,
+      "evidence_items": 0,
+      "valid_quotes": 0,
+      "cited_retrieved": 0,
+      "cited_gold": 0,
+      "all_quotes_valid": true,
+      "verdict_without_evidence": false
+    }
+  ]
+}
